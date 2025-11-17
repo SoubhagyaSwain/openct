@@ -78,7 +78,7 @@ class _EventDetailsState extends State<EventDetails> {
                   height: 200,
                   fit: BoxFit.cover,
                 ),
-                /*Positioned.fill(
+                Positioned.fill(
                   child: Center(
                     child: IconButton(icon: Icon(Icons.play_circle_fill, size: 64, color: Colors.white), onPressed: (){
                       Navigator.push(
@@ -89,7 +89,7 @@ class _EventDetailsState extends State<EventDetails> {
                       );
                     },),
                   ),
-                )*/
+                )
               ],
             ),
 
