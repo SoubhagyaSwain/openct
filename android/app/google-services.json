@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "256385766872",
+    "project_id": "openct-5f677",
+    "storage_bucket": "openct-5f677.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:256385766872:android:bd80432039e26b29e44ead",
+        "android_client_info": {
+          "package_name": "com.open.ct.openct"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDZ-EB0hnkWcuctjzUg2YxZ67zDwBCBa9w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
