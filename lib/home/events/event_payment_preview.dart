@@ -67,7 +67,7 @@ class _EventPaymentPreviewState extends State<EventPaymentPreview> {
   void initState() {
     // TODO: implement initState
     super.initState();
-    cfPaymentGatewayService.setCallback(verifyPayment, onError);
+    //cfPaymentGatewayService.setCallback(verifyPayment, onError);
     getStateCodes();
   }
 
@@ -77,13 +77,9 @@ class _EventPaymentPreviewState extends State<EventPaymentPreview> {
     callPaymentStatusAPI(orderId);
   }
 
-  void onError(CFErrorResponse errorResponse, String orderId) {
-   // print("Payment failed for Order: $orderId");
-   // print("Error: ${errorResponse.getMessage()}");
-    // Show error UI
-   // callBookingAPI();
-    //callPaymentStatusAPI(orderId);
-  }
+  /*void onError(CFErrorResponse errorResponse, String orderId) {
+
+  }*/
 
   @override
   Widget build(BuildContext context) {
@@ -548,14 +544,6 @@ class _EventPaymentPreviewState extends State<EventPaymentPreview> {
     var url = Uri.parse(ApiUrls.orderIdForPaymentURL);
     print('orderIdForPaymentURL URL $url');
 
-    /*{
-  "order_id": "order_12345678",
-  "order_amount": 100.50,
-  "customer_id": "USER123",
-  "customer_name": "John Doe",
-  "customer_email": "john@example.com",
-  "customer_phone": "+919999999999"
-}*/
 
     final Random random = Random();
     int randomNumber = random.nextInt(1000);

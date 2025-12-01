@@ -464,10 +464,10 @@ class _ProfileScreenState extends State<ProfileScreen> {
   Future<void> callDeleteSpiritAPI(int post_id, String posted_userid, BuildContext context) async{
    // LoadingDialog.newDialog(context);
     var url = Uri.parse('${ApiUrls.deleteSpiritURL}?user_id=$posted_userid&post_id=$post_id');
-   // print('DELETE SPIRIT URL $url');
+    print('DELETE SPIRIT URL $url');
 
     var response = await http.get(url);
-   // print("DELETE SPIRIT RESPONSE: ${response.body}");
+    print("DELETE SPIRIT RESPONSE: ${response.body}");
 
     if (response.statusCode == 200) {
       //LoadingDialog.closeLoader(context);

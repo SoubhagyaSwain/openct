@@ -61,6 +61,18 @@ android {
             useLegacyPackaging = false
         }
     }
+
+    defaultConfig {
+        multiDexEnabled true
+        vectorDrawables.useSupportLibrary = true
+    }
+
+        // Add 16KB page size support
+    bundle {
+        abi {
+            enableSplit = true
+        }
+    }
 }
 
 dependencies {

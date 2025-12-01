@@ -350,18 +350,18 @@ class _ProfileSetupScreenState extends State<ProfileSetupScreen> {
   Future<List<String>> fetchImageUrls() async {
     await Future.delayed(Duration(seconds: 2)); // Simulate network delay
     return [
-      'https://betatek.in/openct/admin/api/profiles/1.png',
-      'https://betatek.in/openct/admin/api/profiles/2.png',
-      'https://betatek.in/openct/admin/api/profiles/3.png',
-      'https://betatek.in/openct/admin/api/profiles/4.png',
-      'https://betatek.in/openct/admin/api/profiles/5.png',
-      'https://betatek.in/openct/admin/api/profiles/6.png',
-      'https://betatek.in/openct/admin/api/profiles/7.png',
-      'https://betatek.in/openct/admin/api/profiles/8.png',
-      'https://betatek.in/openct/admin/api/profiles/9.png',
-      'https://betatek.in/openct/admin/api/profiles/10.png',
-      'https://betatek.in/openct/admin/api/profiles/11.png',
-      'https://betatek.in/openct/admin/api/profiles/12.png',
+      'https://betatek.in/openct/admin/api2/profiles/1.png',
+      'https://betatek.in/openct/admin/api2/profiles/2.png',
+      'https://betatek.in/openct/admin/api2/profiles/3.png',
+      'https://betatek.in/openct/admin/api2/profiles/4.png',
+      'https://betatek.in/openct/admin/api2/profiles/5.png',
+      'https://betatek.in/openct/admin/api2/profiles/6.png',
+      'https://betatek.in/openct/admin/api2/profiles/7.png',
+      'https://betatek.in/openct/admin/api2/profiles/8.png',
+      'https://betatek.in/openct/admin/api2/profiles/9.png',
+      'https://betatek.in/openct/admin/api2/profiles/10.png',
+      'https://betatek.in/openct/admin/api2/profiles/11.png',
+      'https://betatek.in/openct/admin/api2/profiles/12.png',
     ];
   }
 

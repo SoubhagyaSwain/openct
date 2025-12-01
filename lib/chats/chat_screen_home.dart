@@ -77,16 +77,16 @@ class _ChatScreenHomeState extends State<ChatScreenHome> {
             labelStyle: TextStyle(fontWeight: FontWeight.bold),
             indicatorColor: Colors.blueAccent,
             tabs: const [
-              Tab(text: 'Random'),
-              Tab(text: 'Friends'),
+              /*Tab(text: 'Random'),
+              Tab(text: 'Friends'),*/
               Tab(text: 'Groups'),
             ],
           ),
         ),
         body: TabBarView(
           children: [
-            RandomChatHome(),
-            FriendsChatHome(),
+            /*RandomChatHome(),
+            FriendsChatHome(),*/
             GroupChatHome()
           ],
         ),

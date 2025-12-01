@@ -32,9 +32,9 @@ class MyApp extends StatelessWidget {
           surfaceTintColor: Colors.white,
         ),
         dialogBackgroundColor: Colors.white,
-        dialogTheme: const DialogTheme(
+        /*dialogTheme: const DialogTheme(
             surfaceTintColor: Colors.white
-        ),
+        ),*/
         useMaterial3: true,
         fontFamily: 'Nunito',
         visualDensity: VisualDensity.adaptivePlatformDensity,

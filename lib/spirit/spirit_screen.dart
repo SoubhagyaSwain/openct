@@ -255,10 +255,10 @@ class _SpiritScreenState extends State<SpiritScreen> {
     SharedPreferences prefs = await SharedPreferences.getInstance();
     var id = prefs.getString(SharedPrefs.userId);
     var url = Uri.parse('${ApiUrls.spiritPostsURL}?user_id=${id!}');
-    // print('SPIRIT POST URL $url');
+     print('SPIRIT POST URL $url');
 
     var response = await http.get(url);
-    // print("SPIRIT POST RESPONSE: ${response.body}");
+     print("SPIRIT POST RESPONSE: ${response.body}");
 
     if (response.statusCode == 200) {
       Map<String, dynamic> map = jsonDecode(response.body);

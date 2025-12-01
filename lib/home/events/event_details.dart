@@ -131,13 +131,17 @@ class _EventDetailsState extends State<EventDetails> {
                       }
                     },
                     child: Row(children: [
-                      Icon(Icons.location_on, size: 18),
+                      Icon(Icons.location_on, color: Colors.red, size: 20),
                       SizedBox(width: 6),
                       Flexible(
                         child: Text(
                           widget.event.location,
                           overflow: TextOverflow.ellipsis,
                           maxLines: 2,
+                          style: TextStyle(
+                            color: Colors.red,
+                            fontWeight: FontWeight.bold
+                          ),
                         ),
                       ),
 

@@ -5,6 +5,7 @@ import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:openct/chats/chat_screen_home.dart';
+import 'package:openct/home/events/events_home.dart';
 import 'package:openct/profile/profile_screen.dart';
 import 'package:openct/spirit/spirit_screen.dart';
 import 'package:openct/utils/api_urls.dart';
@@ -32,7 +33,8 @@ class _DashboardState extends State<Dashboard> {
   }
 
   final List<Widget> _pages = [
-    HomeScreen(),
+   // HomeScreen(),
+    EventsHome(),
     SpiritScreen(),
     ChatScreenHome(),
     ProfileScreen(),

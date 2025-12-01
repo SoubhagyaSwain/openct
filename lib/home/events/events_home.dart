@@ -38,7 +38,7 @@ class _EventsHomeState extends State<EventsHome> {
   Widget build(BuildContext context) {
     return Scaffold(
 
-      appBar: AppBar(
+      /*appBar: AppBar(
         title: Text("Events"),
         leading: IconButton(
           icon: Icon(Icons.arrow_back),
@@ -49,20 +49,22 @@ class _EventsHomeState extends State<EventsHome> {
         elevation: 0,
         backgroundColor: Colors.white,
         foregroundColor: Colors.black,
-      ),
-      body: ListView(
-        padding: EdgeInsets.all(16),
-        children: [
-          dataLoaded ? banner() : SizedBox(),
-          SizedBox(height: 20),
-          if(dataLoaded)...[
-            ...events.map((event) => _buildEventCard(event)).toList() ,
-          ]else...[
-            _buildEventShimmer(),
-          ]
-
-
-        ],
+      ),*/
+      body: SafeArea(
+        child: ListView(
+          padding: EdgeInsets.all(16),
+          children: [
+            dataLoaded ? banner() : SizedBox(),
+            SizedBox(height: 20),
+            if(dataLoaded)...[
+              ...events.map((event) => _buildEventCard(event)).toList() ,
+            ]else...[
+              _buildEventShimmer(),
+            ]
+        
+        
+          ],
+        ),
       ),
     );
   }
@@ -190,72 +192,77 @@ class _EventsHomeState extends State<EventsHome> {
 
 
   Widget _buildEventCard(Event event) {
-    return Card(
-      margin: EdgeInsets.only(bottom: 16),
-      color: Colors.white,
-      elevation: 10,
-      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          ClipRRect(
-            borderRadius: BorderRadius.vertical(top: Radius.circular(16)),
-            child: Image.network(event.image), // Replace with NetworkImage or AssetImage
-          ),
-          Padding(
-            padding: const EdgeInsets.all(12.0),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text(event.title, style: TextStyle(fontWeight: FontWeight.bold)),
-                SizedBox(height: 4),
-               // Text(event.ageRange),
-               // Text('Age 20-45'),
-               // SizedBox(height: 8),
-                Row(
-                  children: [
-                    Icon(Icons.calendar_month, size: 16),
-                    SizedBox(width: 4),
-                    Text(event.date),
-                  ],
-                ),
-                SizedBox(height: 8),
-                Row(
-                  children: [
-                  //  Icon(Icons.location_on, size: 16),
-                    SizedBox(width: 4),
-                    Flexible(
-                      child: Text(
-                        event.location,
-                        overflow: TextOverflow.ellipsis,
-                        maxLines: 2,
-                      ),
-                    ),
-                  ],
-                ),
-                SizedBox(height: 8),
-                Row(
-                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                  children: [
-                    Text('₹ '+event.price, style: TextStyle(fontSize: 16, fontWeight: FontWeight.bold)),
-                    ElevatedButton(
-                      onPressed: () {
-                        Get.to(EventDetails(event : event));
-                      },
-                      style: ElevatedButton.styleFrom(
-                        backgroundColor: Colors.blue[700],
-                        shape: RoundedRectangleBorder(
-                          borderRadius: BorderRadius.circular(8),
+    return InkWell(
+      onTap: (){
+        Get.to(EventDetails(event : event));
+      },
+      child: Card(
+        margin: EdgeInsets.only(bottom: 16),
+        color: Colors.white,
+        elevation: 10,
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            ClipRRect(
+              borderRadius: BorderRadius.vertical(top: Radius.circular(16)),
+              child: Image.network(event.image), // Replace with NetworkImage or AssetImage
+            ),
+            Padding(
+              padding: const EdgeInsets.all(12.0),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(event.title, style: TextStyle(fontWeight: FontWeight.bold)),
+                  SizedBox(height: 4),
+                 // Text(event.ageRange),
+                 // Text('Age 20-45'),
+                 // SizedBox(height: 8),
+                  Row(
+                    children: [
+                      Icon(Icons.calendar_month, size: 16),
+                      SizedBox(width: 4),
+                      Text(event.date),
+                    ],
+                  ),
+                  SizedBox(height: 8),
+                  Row(
+                    children: [
+                    //  Icon(Icons.location_on, size: 16),
+                      SizedBox(width: 4),
+                      Flexible(
+                        child: Text(
+                          event.location,
+                          overflow: TextOverflow.ellipsis,
+                          maxLines: 2,
                         ),
                       ),
-                      child: Text("Book Now", style: TextStyle(color: Colors.white, fontWeight: FontWeight.bold),),
-                    )
-                  ],
-                ),
-              ],
-            ),
-          )
-        ],
+                    ],
+                  ),
+                  SizedBox(height: 8),
+                  Row(
+                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                    children: [
+                      Text('₹ '+event.price, style: TextStyle(fontSize: 16, fontWeight: FontWeight.bold)),
+                      ElevatedButton(
+                        onPressed: () {
+                          Get.to(EventDetails(event : event));
+                        },
+                        style: ElevatedButton.styleFrom(
+                          backgroundColor: Colors.blue[700],
+                          shape: RoundedRectangleBorder(
+                            borderRadius: BorderRadius.circular(8),
+                          ),
+                        ),
+                        child: Text("Book Now", style: TextStyle(color: Colors.white, fontWeight: FontWeight.bold),),
+                      )
+                    ],
+                  ),
+                ],
+              ),
+            )
+          ],
+        ),
       ),
     );
   }
